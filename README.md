@@ -1,33 +1,20 @@
-# SneakX - Sneaker Shopping App 👟
+# Shh
 
-SneakX is a modern and feature-rich Flutter application designed. It offers a seamless shopping experience with functionalities like product browsing, cart management, and wishlist tracking. Built with **Flutter**, SneakX ensures a smooth shopping experience.
+Quiet slippers for the kitchen at night. It works on phones and computers.
 
----
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Features 🚀
-- **Sneaker Catalog**: Browse and explore an extensive collection of sneakers.
-- **Cart Management**: Add items to your cart and manage them effortlessly.
-- **Wishlist**: Save your favorite sneakers for later.
-- **Modern UI**: Clean, responsive design optimized for Android and iOS.
+## Run it
 
----
+Open `index.html` in a browser. There is nothing to install.
 
-## Screenshots 📸
+## Change it
 
-![Stellar School Mobile App UI Kit (Community)](https://github.com/user-attachments/assets/8396c798-3906-4f13-a526-f659ff1eaa47)
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-![Thumbnail2](https://github.com/user-attachments/assets/10e05cec-b317-4ce8-9404-60dd5a2f1d75)
+This is a demo. Orders are not sent anywhere.
 
----
+## Source
 
-## Tech Stack 🛠️
-- **Flutter**: For building a beautiful, cross-platform UI.
-- **Provider**: State management for a scalable architecture.
-
----
-
-## Installation and Setup 📦
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/nomispal/sneakx.git
-   cd sneakx
+Based on SneakX, a Flutter app. The page, styles and scripts were rewritten; the pictures were drawn for this version. The original source is kept in `flutter-app/`.
